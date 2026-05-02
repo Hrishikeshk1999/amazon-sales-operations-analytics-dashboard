@@ -25,11 +25,7 @@ Fulfillment & courier performance tracking
 Power BI (DAX, Visualization)
 Excel (Data Cleaning)
 
-
-
-
-
-
-🔹 Dataset
-
-Dataset available in /dataset folder.
+🔹 Screenshots
+![Overview](screenshots/overview_dashboard.png)
+![Product Analysis](screenshots/product_analysis.png)
+![Operations](screenshots/operations_fulfillment_analysis.png)
